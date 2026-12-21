@@ -20,7 +20,7 @@ export async function POST(req: NextRequest) {
       env.STRIPE_WEBHOOK_SECRET,
     );
 
-    console.log(`Received event: ${event.type}`, event.data.object);
+    console.log(`Received event: ${event.type}`);
 
     switch (event.type) {
       case "checkout.session.completed":

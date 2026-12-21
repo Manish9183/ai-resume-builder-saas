@@ -10,7 +10,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "9x02daft5v1omw6p.public.blob.vercel-storage.com"
+        hostname: "*.public.blob.vercel-storage.com"
       }
     ]
   }

@@ -51,7 +51,7 @@ An AI-powered, full-stack resume builder that helps users create polished resume
    npm ci --legacy-peer-deps
    ```
 
-   The included lockfile uses a React 19 release candidate, so the legacy peer dependency option helps resolve packages with older peer ranges.
+   The legacy peer dependency option resolves dependencies that still declare older React peer ranges.
 
 3. Copy `.env.example` to `.env` and fill in your own database connection details, API keys, and Stripe price IDs.
 
