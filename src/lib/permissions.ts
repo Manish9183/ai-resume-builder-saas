@@ -5,7 +5,7 @@ export function canCreateResume(
   currentResumeCount: number,
 ) {
   const maxResumeMap: Record<SubscriptionLevel, number> = {
-    free: 1,
+    free: 3,
     pro: 3,
     pro_plus: Infinity,
   };
@@ -16,9 +16,9 @@ export function canCreateResume(
 }
 
 export function canUseAITools(subscriptionLevel: SubscriptionLevel) {
-  return subscriptionLevel !== "free";
+  return ["free", "pro", "pro_plus"].includes(subscriptionLevel);
 }
 
 export function canUseCustomizations(subscriptionLevel: SubscriptionLevel) {
-  return subscriptionLevel === "pro_plus";
+  return ["free", "pro", "pro_plus"].includes(subscriptionLevel);
 }
