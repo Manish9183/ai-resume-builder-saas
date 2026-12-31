@@ -65,7 +65,7 @@ export async function generateSummary(input: GenerateSummaryInput) {
 
 
   const completion = await openai.chat.completions.create({
-    model: "llama-3.3-70b-versatile",
+    model: "gemini-2.5-flash",
     messages: [
       {
         role: "system",
@@ -121,7 +121,7 @@ export async function generateWorkExperience(
   `;
 
   const completion = await openai.chat.completions.create({
-    model: "llama-3.3-70b-versatile",
+    model: "gemini-2.5-flash",
     messages: [
       {
         role: "system",
